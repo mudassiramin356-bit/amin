@@ -1,0 +1,25 @@
+.main{
+    background-size: cover;
+  background-image: url(forest_dark_background_4k_hd_dark.jpg);
+}
+.coming-soon{
+justify-content: space-between;
+ display: flex;
+    color: rgb(255, 255, 255);
+}
+.soon{
+  width: 820px;
+  height: 500px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  line-height: 30px
+}
+.Go{
+  color: white;
+text-align: center;
+padding-bottom: 40 px;
+
+
+}
